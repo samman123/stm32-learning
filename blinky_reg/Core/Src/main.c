@@ -103,7 +103,7 @@ int main(void)
 
     /* USER CODE BEGIN 3 */
     GPIOA->ODR ^= (1U << 10);           // flip PA10
-    for (volatile uint32_t i = 0; i < 1000000; i++);  // crude delay
+    for (volatile uint32_t i = 0; i < 5000000; i++);  // crude delay
     }
   /* USER CODE END 3 */
 }
